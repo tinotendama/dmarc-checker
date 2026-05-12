@@ -123,6 +123,12 @@ python dmarc_checker.py --domain example.com --dkim-selector k1
 ```
 
 ---
+## Want automated network monitoring too?
+
+If you manage network devices, **[Auvik](https://try.auvik.com/gq1w19wktil1)** 
+automatically discovers, maps and monitors your entire network — 
+no manual configuration needed. Free trial available.
+(Affiliate link — I recommend it to network engineers.)
 
 ## Want automated monitoring instead of running this manually?
 
